@@ -16,10 +16,10 @@ I'm Aiman, a software engineer from Israel. I spent almost four years at Amdocs,
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg">
-  <img src="./assets/impact-light.svg" width="100%" alt="HAR-tool: 96% fewer production incidents. Pioneer Award for a multi-agent system. Escalation point for critical production issues.">
+  <img src="./assets/impact-light.svg" width="100%" alt="HAR-tool: 96% fewer incidents. Pioneer Award for a multi-agent system. Escalation point for critical production issues.">
 </picture>
 
-- Built **HAR-tool**, an analyzer for HAR files. Production incidents went from about 500 a week to about 20.
+- Built **HAR-tool**, an analyzer for HAR files. Incidents went from about 500 a week to about 20.
 - Built a multi-agent system with LangGraph and FastMCP on top of Perforce, JIRA and Confluence. It won the **Pioneer Award**.
 - Re-architected our Filebeat setup, integrated it with the ELK stack, and optimized Spring services with AOP.
 - Was an escalation point for critical production issues, and in my last role I worked directly with the client.

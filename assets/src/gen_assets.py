@@ -267,13 +267,13 @@ def tiles(theme):
     W, H, gap = 1200, 236, 24
     tw = (W - 2 * gap) / 3
     s = [svg_open(W, H, "Impact at Amdocs",
-                  "HAR-tool: 96% fewer production incidents, from about 500 to about 20 a week. "
+                  "HAR-tool: 96% fewer incidents, from about 500 to about 20 a week. "
                   "Pioneer Award for a multi-agent system built with LangGraph and FastMCP. "
                   "Escalation point for critical production issues.")]
     s.append(f'<defs>{grad_defs(P)}<radialGradient id="gl"><stop offset="0" stop-color="{P["c1"]}" '
              f'stop-opacity="{P["cardglow"]}"/><stop offset="1" stop-color="{P["c1"]}" stop-opacity="0"/></radialGradient></defs>')
     items = [
-        ("IMPACT · HAR-TOOL", "num", "96%", "fewer prod incidents", "~500 → ~20 a week"),
+        ("IMPACT · HAR-TOOL", "num", "96%", "fewer incidents", "~500 → ~20 a week"),
         ("RECOGNITION", "trophy", None, "Pioneer Award", "LangGraph + FastMCP agents"),
         ("OWNERSHIP", "bolt", None, "Escalation point", "for critical prod issues"),
     ]
