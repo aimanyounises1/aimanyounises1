@@ -16,26 +16,27 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Generate stats card
+      # Colors match the custom graphics in ./assets (dark and light variants).
+      - name: Generate stats card (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&count_private=true
-          path: profile/stats.svg
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=stars,issues,contribs&show=prs_merged&count_private=true&custom_title=GitHub%20activity&bg_color=0B1222&title_color=E6EDF3&text_color=C3CEDD&icon_color=22D3EE&border_color=22304A&border_radius=16
+          path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate top languages card
+      - name: Generate stats card (light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true
-          path: profile/top-langs.svg
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=stars,issues,contribs&show=prs_merged&count_private=true&custom_title=GitHub%20activity&bg_color=FFFFFF&title_color=0F172A&text_color=2B3A52&icon_color=0891B2&border_color=D5DDE8&border_radius=16
+          path: profile/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add -A profile
           git commit -m "Update README cards" || exit 0
           git push
