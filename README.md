@@ -5,8 +5,8 @@
   <img src="./assets/banner-light.svg" width="100%" alt="Aiman Younis, Senior Software Engineer. I build multi-agent AI systems with LangGraph, MCP, RAG and local LLMs.">
 </picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aimanyounis-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aimanyounis)
-[![Email](https://img.shields.io/badge/Email-aimanyounises%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aimanyounises@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aimanyounis)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aimanyounises@gmail.com)
 
 </div>
 
@@ -49,12 +49,12 @@ My Amdocs code is private, so these are my own projects.
   <img src="./assets/stack-light.svg" width="100%" alt="AI and agents: LangGraph, LangChain, MCP/FastMCP, Ollama, RAG, GraphRAG, AutoGen. Backend: Java, Spring Boot, Python, Node.js, microservices. Frontend: React, Redux, Next.js, TypeScript. Data and infra: PostgreSQL, MongoDB, Couchbase, ELK/Filebeat, Docker, Kubernetes, AWS.">
 </picture>
 
-### GitHub activity
-
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
-  <img src="./profile/stats-light.svg" width="49.5%" alt="GitHub activity: commits in the last year and pull requests.">
+  <img src="./profile/stats-light.svg" width="304" alt="GitHub activity: commits in the last year and pull requests.">
 </picture>
+</p>
 
 ### Education
 
